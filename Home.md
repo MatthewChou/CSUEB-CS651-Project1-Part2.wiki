@@ -18,5 +18,7 @@ This project deploys the PlatePal website on an AWS EC2 Ubuntu instance using Do
 ## Documentation
 
 Special Issues= turn in a pdf answering the special issue 1 and special issue 2
+
 YouTube Link = link to YouTube video
+
 Docker Creation = document with screenshots showing youir docker creation and deployment. If you used DockerHub or other resources AWC ECR, ECS explain that and show screenshots of the AWS related consoles.

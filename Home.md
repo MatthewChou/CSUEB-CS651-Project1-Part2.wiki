@@ -4,6 +4,8 @@ Welcome to the CSUEB-CS651-Project1-Part2 wiki!
 
 This project deploys the PlatePal website on an AWS EC2 Ubuntu instance using Docker and Apache.
 
+http://http://100.51.50.12/
+
 ## Project Components
 
 - AWS EC2 Ubuntu instance
